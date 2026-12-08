@@ -2,3 +2,8 @@
 id = "GHSA-g3hv-75wg-m249"
 ignoreUntil = 2027-01-08
 reason = "minimatch ReDoS, reached only through eslint at dev time. The fix needs a breaking eslint bump; revisit then."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-02-14
+reason = "minimatch only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
