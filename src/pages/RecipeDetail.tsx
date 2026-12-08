@@ -72,10 +72,10 @@ export function RecipeDetail() {
       </div>
 
       <main className="flex-1 overflow-y-auto">
-        <div className="flex gap-0 h-full">
+        <div className="flex gap-0 h-full max-md:flex-col max-md:h-auto">
 
           {/* LEFT: image + meta */}
-          <div className="w-[420px] shrink-0 flex flex-col">
+          <div className="w-[420px] max-md:w-full shrink-0 flex flex-col">
             <div className="relative h-[280px] shrink-0 overflow-hidden">
               <img src={recipe.image} alt={title} className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />

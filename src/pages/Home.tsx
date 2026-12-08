@@ -25,7 +25,7 @@ export function Home() {
       />
 
       <main className="flex-1 overflow-y-auto">
-        <div className="flex gap-6 p-8 h-full">
+        <div className="flex gap-6 p-8 h-full max-md:flex-col max-md:p-4 max-md:h-auto">
 
           {/* LEFT COLUMN */}
           <div className="flex-1 flex flex-col gap-6 min-w-0">
@@ -101,7 +101,7 @@ export function Home() {
                   {t('home.seeAll')}
                 </button>
               </div>
-              <div className="grid grid-cols-4 gap-4">
+              <div className="grid grid-cols-4 max-lg:grid-cols-2 max-md:grid-cols-1 gap-4">
                 {trending.map((r, i) => (
                   <RecipeCard key={r.id} recipe={r} index={i} size="sm" />
                 ))}
@@ -110,7 +110,7 @@ export function Home() {
           </div>
 
           {/* RIGHT COLUMN */}
-          <div className="w-[288px] shrink-0 flex flex-col gap-5">
+          <div className="w-[288px] max-md:w-full shrink-0 flex flex-col gap-5">
 
             {/* Stats card */}
             <motion.div
