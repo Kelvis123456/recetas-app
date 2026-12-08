@@ -8,6 +8,7 @@ import { RecipeDetail } from './pages/RecipeDetail'
 import { GroceryList } from './pages/GroceryList'
 import { MealPlan } from './pages/MealPlan'
 import { AddRecipe } from './pages/AddRecipe'
+import { NotFound } from './pages/NotFound'
 import './i18n'
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
             <Route path="/add-recipe"  element={<AddRecipe />} />
             <Route path="/settings"    element={<Settings />} />
             <Route path="/recipe/:id"  element={<RecipeDetail />} />
+            <Route path="*"            element={<NotFound />} />
           </Routes>
         </div>
       </div>

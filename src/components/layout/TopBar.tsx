@@ -146,17 +146,17 @@ export function TopBar({ title, subtitle }: TopBarProps) {
   const hasUnread = !notifRead
 
   return (
-    <header className="h-[72px] shrink-0 flex items-center justify-between px-8 bg-cream dark:bg-dark-bg border-b border-stone/20 dark:border-dark-border relative z-30">
+    <header className="h-[72px] shrink-0 flex items-center justify-between gap-3 px-8 max-md:px-4 bg-cream dark:bg-dark-bg border-b border-stone/20 dark:border-dark-border relative z-30">
       <div>
         {subtitle && (
           <p className="text-ink-soft dark:text-dark-muted text-[13px]">{subtitle}</p>
         )}
-        <h1 className="font-serif text-[22px] font-bold text-ink dark:text-dark-text leading-tight">{title}</h1>
+        <h1 className="font-serif text-[22px] max-md:text-base font-bold text-ink dark:text-dark-text leading-tight">{title}</h1>
       </div>
 
       <div className="flex items-center gap-3">
         {/* Search with autocomplete */}
-        <div className="relative">
+        <div className="relative max-md:hidden">
           <div className={`flex items-center gap-2 bg-white dark:bg-dark-card rounded-full px-4 h-10 w-72 shadow-sm transition-shadow ${searchFocused ? 'ring-2 ring-terracotta/40' : ''}`}>
             <Search size={15} className={`shrink-0 transition-colors ${searchFocused ? 'text-terracotta' : 'text-stone dark:text-dark-muted'}`} />
             <input
